@@ -2,6 +2,6 @@
 <br><br>
 <img src="http://villasforrentindubai.yolasite.com/resources/skyline-of-dubai-289976_640.jpg?timestamp=1425368019638" alt="dubai property" width="300" align="right">The UAE was picked to host the world Expo in Dubai in 2020, making it the first time the cultural exhibition is held in the Center East. Drawing international interest, the Expo 2020 Dubai is predicted to entice twenty five million site visitors, 70 for each cent who will probably be from overseas.
 <br><br>
-Held underneath the theme of Connecting Minds, Producing the future, indicative the impressive character of relationship and co-operation which includes driven the UAE’s good results in pioneering new paths of development and innovation. Exclusive Link is a leading <strong><a href="http://www.exclusive-links.com/" target="_blank">real estate companies in dubai</a></strong>.
+Held underneath the theme of Connecting Minds, Producing the future, indicative the impressive character of relationship and co-operation which includes driven the UAE’s good results in pioneering new paths of development and innovation. Exclusive Link is a leading real estate companies in dubai.
 <br><br>
 This will be the initial Expo wherein nearly all of guests come from over and above a nation’s borders. Operating from twenty October 2020 via 10 April 2021, the Expo will start the country’s Golden Jubilee get together and serve as a springboard out of which to inaugurate a progressive and eco friendly eyesight for your arriving decades.</div>
